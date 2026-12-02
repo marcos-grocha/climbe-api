@@ -33,6 +33,9 @@ class Settings(BaseSettings):
     admin_email: str = "admin@climbe.local"
     admin_password: str = "climbe-admin-trocar"
 
+    # Uploads (storage local de documentos)
+    upload_dir: str = "uploads"
+
     # Google OAuth
     google_client_id: str = ""
     google_client_secret: str = ""

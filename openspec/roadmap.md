@@ -68,9 +68,10 @@ Lista de capabilities planejadas para a API. **Não são specs detalhadas** — 
 **Pasta:** `changes/archive/crud-contratos/`
 **Closes:** #14
 
-### `[todo]` documentos
+### `[done]` documentos
 > Upload de documentos (multipart/form-data). Storage local em `uploads/{contrato_id}/{tipo}/`. Tipos obrigatórios: Balanço, DRE, planilhas gerenciais, CNPJ, Contrato Social. Validação pelo analista responsável (`/documentos/{id}/validar` e `/reprovar`). Status: `pendente` → `valido`/`invalido` (com observação).
 
+**Pasta:** `changes/archive/documentos/`
 **Closes:** #15, #16
 
 ### `[todo]` auth-google

@@ -10,6 +10,7 @@ from app.routers import (
     auth,
     cargos,
     contratos,
+    documentos,
     empresas,
     health,
     propostas,
@@ -45,3 +46,4 @@ app.include_router(servicos.router)
 app.include_router(empresas.router)
 app.include_router(propostas.router)
 app.include_router(contratos.router)
+app.include_router(documentos.router)
