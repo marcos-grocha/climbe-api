@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from typing import TYPE_CHECKING
 
-from sqlalchemy import ForeignKey, String
+from sqlalchemy import ForeignKey, String, Text
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from app.database import Base
@@ -23,6 +23,7 @@ class Documento(Base, TimestampMixin):
     validado: Mapped[str] = mapped_column(
         String(255), default="pendente", server_default="pendente"
     )
+    observacao: Mapped[str | None] = mapped_column(Text)
     analista_id: Mapped[int | None] = mapped_column(
         ForeignKey("usuarios.id_usuario", ondelete="SET NULL")
     )

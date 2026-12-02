@@ -140,3 +140,9 @@ class ContratoTransicaoInvalidaError(AppError):
     status_code = status.HTTP_409_CONFLICT
     code = "CONTRATO_TRANSICAO_INVALIDA"
     detail = "Transição de status inválida para o contrato"
+
+
+class DocumentoNaoEncontradoError(AppError):
+    status_code = status.HTTP_404_NOT_FOUND
+    code = "DOCUMENTO_NAO_ENCONTRADO"
+    detail = "Documento não encontrado"
